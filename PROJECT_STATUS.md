@@ -1,6 +1,6 @@
 # Project status
 
-Local pilot with measured results. Public deployment, independent reproduction and external review remain pending.
+Public pilot with measured results and a verified [interactive workbench](https://ather-advik.github.io/neuraldynamics/). Independent student reproduction and external scientific review remain pending.
 
 At current 10 and step 0.025 ms, Euler had 0.82546 mV trace RMSE while RK4 had 0.000334 mV. At 0.10 ms and 0.20 ms both fixed-step methods failed the numerical safety bounds for that current.
 
