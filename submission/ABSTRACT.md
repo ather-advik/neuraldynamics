@@ -1,0 +1,5 @@
+# Research summary for internal review
+
+How do membrane model complexity and integration choice affect simulated voltage traces and spike timing? Drive a classical Hodgkin–Huxley membrane at three constant currents and integrate with Euler, RK4 and adaptive DOP853. Record trace RMSE, spike times and failures under timestep sweeps. Compare with the exact passive step in a separate three-unit integrate-and-fire network. At current 10 and step 0.025 ms, Euler had 0.82546 mV trace RMSE while RK4 had 0.000334 mV. At 0.10 ms and 0.20 ms both fixed-step methods failed the numerical safety bounds for that current. Uses a classical parameterization and a separately chosen LIF drive. A subthreshold LIF update is exact within its model. Grid-constrained spikes and synapses still have temporal discretization error. No recordings, medical application or in vivo fidelity was evaluated.
+
+For internal review. Check the organizer's originality and attribution requirements before preparing a submission.
